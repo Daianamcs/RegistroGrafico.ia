@@ -1,0 +1,7 @@
+{
+  "name": "GeoApp & AI Studio",
+  "description": "Una plataforma profesional de gestión de archivos GIS con edición visual integrada mediante IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
